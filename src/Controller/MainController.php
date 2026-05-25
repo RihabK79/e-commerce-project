@@ -21,23 +21,12 @@ final class MainController extends AbstractController
         return $this->render('main/profile.html.twig');
     }
 
-    #[Route('/product-details', name: 'product-details')]
-    public function productDetails()
-    {
-        return $this->render('main/product_details.html.twig');
-    }
-
     #[Route('/', name: 'home')]
     public function index(): Response
     {
         return $this->render('main/index.html.twig');
     }
 
-    #[Route('/categories', name: 'categories')]
-    public function categories()
-    {
-        return $this->render('main/browse_categories.html.twig');
-    }
 
     #[Route('/cart', name: 'cart')]
     public function cart()
@@ -45,9 +34,5 @@ final class MainController extends AbstractController
         return $this->render('main/cart.html.twig');
     }
 
-    #[Route('/products-by-category', name: 'product_by_category')]
-    public function productsByCategory()
-    {
-        return $this->render('main/products_by_category.html.twig');
-    }
+    
     }
